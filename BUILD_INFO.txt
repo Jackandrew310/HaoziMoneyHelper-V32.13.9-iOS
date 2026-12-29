@@ -1,0 +1,4 @@
+Haozi Money Helper v32.13.5 (Build 3505) — True Leader Live Sync + Non-Fullscreen Hero Polish
+Strategy SSOT: v32.6.0-ssot (hash 4f0c98f754652026)
+Fixes: Dual-platform True Leader quote bar live refresh & auto-rerender (Win core_strategy/core_util + iOS ios_engine/leaders_v325), Windows non-fullscreen 2-row architectural quote header responsive layout (zero crushed middle column / zero vertical '沪市' wrap)
+Built At: 2026-12-29T10:49:15+0000
